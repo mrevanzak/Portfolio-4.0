@@ -1314,6 +1314,9 @@ h2 {
   .experience-item::details-content {
     block-size: 0;
     overflow: hidden;
+    /* Widen the clip box so the work link's focus ring (2px + 3px offset) isn't cropped. */
+    padding-inline: 6px;
+    margin-inline: -6px;
     transition:
       block-size 300ms var(--ease-out-quint),
       content-visibility 300ms allow-discrete;
